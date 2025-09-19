@@ -57,42 +57,84 @@
 </head>
 <body>
 
-  <div class="panel">
-    <h1>🔥 Blox Fruits Services 🔥</h1>
-    <p>🏆 First buy = Kobe</p>
-    <p>💡 Prices are <strong>for each account</strong></p>
-    <p class="warning">⚠️ Only for 1 YEAR ACC — if not you will get ban 🚫</p>
+<div class="panel">
+  <h1>🔥 Blox Fruits Services 🔥</h1>
+  <p>🏆 First buy = Kobe</p>
+  <p>💡 Prices are <strong>for each account</strong></p>
+  <p class="warning">⚠️ Only for 1 YEAR ACC — if not you will get ban 🚫</p>
 
-    <label for="service">📋 Select Service:</label>
-    <select id="service">
-      <optgroup label="⚡ Level Service">
-        <option value="5">1 - 500 ➝ ₱5 (per acc)</option>
-        <option value="10">1 - 1000 ➝ ₱10 (per acc)</option>
-        <option value="15">1 - 1500 ➝ ₱15 (per acc)</option>
-        <option value="20">1 - 2000 ➝ ₱20 (per acc)</option>
-        <option value="25">1 - 2500 ➝ ₱25 (per acc)</option>
-        <option value="30">2600+ ➝ ₱30 (per acc)</option>
-      </optgroup>
-      <optgroup label="🔥 Race Awakening">
-        <option value="15">Stage 1 ➝ ₱15 (per acc)</option>
-        <option value="20">Stage 2 ➝ ₱20 (per acc)</option>
-        <option value="25">Stage 3 ➝ ₱25 (per acc)</option>
-      </optgroup>
-      <optgroup label="🔓 Unlocks">
-        <option value="10">Second Sea ➝ ₱10 (per acc)</option>
-        <option value="15">Third Sea ➝ ₱15 (per acc)</option>
-        <option value="12">Godhuman ➝ ₱12 (per acc)</option>
-      </optgroup>
-      <optgroup label="💪 Melee & Defense">
-        <option value="20">Melee Max ➝ ₱20 (per acc)</option>
-        <option value="20">Defense Max ➝ ₱20 (per acc)</option>
-        <option value="12">Melee Mastery 300 ➝ ₱12 (per acc)</option>
-        <option value="15">Melee Mastery 600 ➝ ₱15 (per acc)</option>
-      </optgroup>
-    </select>
+  <label for="service">📋 Select Service:</label>
+  <select id="service">
+    <!-- Level Services -->
+    <optgroup label="⚡ Level Service">
+      <option value="5">1 - 500 ➝ ₱5 (per acc)</option>
+      <option value="10">1 - 1000 ➝ ₱10 (per acc)</option>
+      <option value="15">1 - 1500 ➝ ₱15 (per acc)</option>
+      <option value="20">1 - 2000 ➝ ₱20 (per acc)</option>
+      <option value="25">1 - 2500 ➝ ₱25 (per acc)</option>
+      <option value="30">2600+ ➝ ₱30 (per acc)</option>
+    </optgroup>
 
-    <button onclick="window.open('https://www.facebook.com/share/1BGP4Pi7pY','_blank')">Buy Now</button>
-  </div>
+    <!-- Race Awakening -->
+    <optgroup label="🔥 Race Awakening">
+      <option value="15">Ghoul v1 ➝ ₱15</option>
+      <option value="16">Ghoul v2 ➝ ₱16</option>
+      <option value="17">Ghoul v3 ➝ ₱17</option>
+      <option value="18">Ghoul v4 ➝ ₱18</option>
+      <option value="15">Cyborg v1 ➝ ₱15</option>
+      <option value="16">Cyborg v2 ➝ ₱16</option>
+      <option value="17">Cyborg v3 ➝ ₱17</option>
+      <option value="18">Cyborg v4 ➝ ₱18</option>
+      <option value="15">Mink v1 ➝ ₱15</option>
+      <option value="16">Mink v2 ➝ ₱16</option>
+      <option value="17">Mink v3 ➝ ₱17</option>
+      <option value="18">Mink v4 ➝ ₱18</option>
+      <option value="15">Human v1 ➝ ₱15</option>
+      <option value="16">Human v2 ➝ ₱16</option>
+      <option value="17">Human v3 ➝ ₱17</option>
+      <option value="18">Human v4 ➝ ₱18</option>
+      <option value="15">Fishman v1 ➝ ₱15</option>
+      <option value="16">Fishman v2 ➝ ₱16</option>
+      <option value="17">Fishman v3 ➝ ₱17</option>
+      <option value="18">Fishman v4 ➝ ₱18</option>
+    </optgroup>
+
+    <!-- Unlocks -->
+    <optgroup label="🔓 Unlocks">
+      <option value="10">Second Sea ➝ ₱10 (per acc)</option>
+      <option value="15">Third Sea ➝ ₱15 (per acc)</option>
+      <option value="12">Godhuman ➝ ₱12 (per acc)</option>
+      <option value="18">All Melee Unlocks ➝ ₱18</option>
+      <option value="18">All Fighting Styles Unlocks ➝ ₱18</option>
+      <option value="20">Max Quests Completed ➝ ₱20</option>
+    </optgroup>
+
+    <!-- Melee & Defense -->
+    <optgroup label="💪 Melee & Defense">
+      <option value="20">Melee Max ➝ ₱20</option>
+      <option value="20">Defense Max ➝ ₱20</option>
+      <option value="12">Melee Mastery 300 ➝ ₱12</option>
+      <option value="15">Melee Mastery 600 ➝ ₱15</option>
+    </optgroup>
+
+    <!-- Mastery Section -->
+    <optgroup label="🗡️ Mastery Boosts">
+      <option value="12">Sword Mastery 300 ➝ ₱12</option>
+      <option value="15">Sword Mastery 600 ➝ ₱15</option>
+      <option value="10">Gun Mastery 300 ➝ ₱10</option>
+      <option value="12">Gun Mastery 600 ➝ ₱12</option>
+      <option value="15">Fighting Style Mastery ➝ ₱15</option>
+    </optgroup>
+
+    <!-- Raid Service -->
+    <optgroup label="⚔️ Raid Service">
+      <option value="8">Boss/Chip Raid ➝ ₱8</option>
+      <option value="12">Raid + Rewards ➝ ₱12</option>
+    </optgroup>
+  </select>
+
+  <button onclick="window.open('https://auctionsommer.github.io/buy.panel/','_blank')">Buy Now</button>
+</div>
 
 </body>
 </html>
