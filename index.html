@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blox Fruits Service Panel</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .panel {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 12px;
+      width: 400px;
+      box-shadow: 0 0 20px rgba(155,0,255,0.5);
+      text-align: center;
+    }
+    .panel h1 {
+      color: #bb86fc;
+      margin-bottom: 10px;
+    }
+    .panel p {
+      font-size: 0.9rem;
+      margin: 8px 0;
+    }
+    select, button {
+      width: 100%;
+      padding: 12px;
+      margin: 12px 0;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+    }
+    button {
+      background: #bb86fc;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #9d4edd;
+    }
+    .warning {
+      color: #ff4444;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="panel">
+    <h1>🔥 Blox Fruits Services 🔥</h1>
+    <p>🏆 First buy = Kobe</p>
+    <p>💡 Prices are <strong>for each account</strong></p>
+    <p class="warning">⚠️ Only for 1 YEAR ACC — if not you will get ban 🚫</p>
+
+    <label for="service">📋 Select Service:</label>
+    <select id="service">
+      <optgroup label="⚡ Level Service">
+        <option value="5">1 - 500 ➝ ₱5 (per acc)</option>
+        <option value="10">1 - 1000 ➝ ₱10 (per acc)</option>
+        <option value="15">1 - 1500 ➝ ₱15 (per acc)</option>
+        <option value="20">1 - 2000 ➝ ₱20 (per acc)</option>
+        <option value="25">1 - 2500 ➝ ₱25 (per acc)</option>
+        <option value="30">2600+ ➝ ₱30 (per acc)</option>
+      </optgroup>
+      <optgroup label="🔥 Race Awakening">
+        <option value="15">Stage 1 ➝ ₱15 (per acc)</option>
+        <option value="20">Stage 2 ➝ ₱20 (per acc)</option>
+        <option value="25">Stage 3 ➝ ₱25 (per acc)</option>
+      </optgroup>
+      <optgroup label="🔓 Unlocks">
+        <option value="10">Second Sea ➝ ₱10 (per acc)</option>
+        <option value="15">Third Sea ➝ ₱15 (per acc)</option>
+        <option value="12">Godhuman ➝ ₱12 (per acc)</option>
+      </optgroup>
+      <optgroup label="💪 Melee & Defense">
+        <option value="20">Melee Max ➝ ₱20 (per acc)</option>
+        <option value="20">Defense Max ➝ ₱20 (per acc)</option>
+        <option value="12">Melee Mastery 300 ➝ ₱12 (per acc)</option>
+        <option value="15">Melee Mastery 600 ➝ ₱15 (per acc)</option>
+      </optgroup>
+    </select>
+
+    <button onclick="window.open('https://www.facebook.com/share/1BGP4Pi7pY','_blank')">Buy Now</button>
+  </div>
+
+</body>
+</html>
